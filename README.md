@@ -1,16 +1,13 @@
-## Hi there 👋
+# Eduardo Cervantes | Business & Financial Analyst
 
-<!--
-**eduardocervantes462050/eduardocervantes462050** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Business Analyst with experience in revenue optimization, financial modeling, and data analytics  
+🛠 SQL | Python | Excel | Financial Modeling | BigQuery  
+📍 San Diego, CA  
 
-Here are some ideas to get you started:
+## What you'll find here
+- Business case studies
+- Financial analysis projects
+- SQL + Python analytics pipelines
+- Executive-ready insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 LinkedIn: https://linkedin.com/in/eduardo-cervantes-707a9a21b
